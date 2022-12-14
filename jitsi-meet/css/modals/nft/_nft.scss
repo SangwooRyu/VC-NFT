@@ -1,0 +1,115 @@
+.nfts-pane {
+    display: flex;
+    flex-basis: 100%;
+    flex-direction: column;
+}
+
+.nft-loading {
+    margin-top: 16px;
+    margin-bottom: 8px;
+    height: 20px;
+}
+
+.nft-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.nft-upload-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.nft-dialog-section-title {
+    color: white;
+    font-size: medium;
+    font-weight: 600;
+    margin-top: 16px;
+}
+
+.nft-upload-label {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    color: #669aec;
+    display: inline-flex;
+    cursor: pointer;
+}
+
+.nft-dialog-img {
+    width: 500px;
+    height: 300px;
+    margin: 8px auto 8px auto;
+    object-fit: contain;
+}
+
+.my-nft-section,
+.nft-select-section,
+.nft-receiver-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.no-nft {
+    padding-top: 8px;
+    padding-left: 4px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.nft-list {
+    display: inline-flex;
+    grid-column-gap: 7px;
+    overflow-y: auto;
+    flex-wrap: wrap;
+}
+
+.grid-limit {
+    max-height: 150px;
+}
+
+.nft-single {
+    margin-top: 8px;
+    border-radius: 6px;
+    height: 100px;
+}
+
+.selectable {
+    box-sizing: border-box;
+}
+
+.selectable:hover {
+    opacity: 0.5;
+    border: 2px solid #99bbf3;
+    display: block;
+    object-fit: cover;
+    cursor: pointer;
+    @media (max-width: 632px) {
+        height: 60px;
+        width: 60px;
+    }
+}
+
+.nft-selected {
+    box-sizing: border-box;
+    object-fit: cover;
+    border: 2px solid #246FE5;
+    display: block;
+    cursor: pointer;
+    @media (max-width: 632px) {
+        height: 60px;
+        width: 60px;
+    }
+}
+
+.nft-dropdown-menu {
+    margin-top: 8px;
+}
+
+.nft-dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 22px;
+    margin-bottom: 22px;
+}

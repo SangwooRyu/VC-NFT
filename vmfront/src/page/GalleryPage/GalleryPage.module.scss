@@ -1,0 +1,138 @@
+@import '../../sass/_variables';
+
+.galleryMain {
+  padding: 0;
+
+  .galleryContent {
+    min-height: $min-content-height;
+    max-width: $max-content-width;
+    background: white;
+    margin: auto;
+    padding: 20px 70px 20px;
+    width: 100%;
+  }
+
+  .fieldContainer {
+    border-bottom: 2px solid #f5f5f5;
+    padding: 0 0 15px 0;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    .message {
+      position: relative;
+      padding: 15px 0 0 80px;
+      width: 60%;
+      vertical-align: top;
+      display: inline-block;
+
+      @include media-breakpoint-down(md) {
+        width: 100%;
+        padding: 10px 0;
+      }
+    }
+  }
+
+  .loading {
+    padding: 20px;
+  }
+
+  .nftList {
+    display: inline-flex;
+    grid-column-gap: 20px;
+    overflow-y: auto;
+    flex-wrap: wrap;
+  }
+
+  .nftSingleContainer {
+    margin-top: 20px;
+    overflow: hidden;
+    flex-direction: column;
+    position: relative;
+
+    &:hover {
+        cursor: pointer;
+    }
+
+    .moreInfo {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        z-index: 100;
+
+        /* typographic styles */
+        color: white;
+        font-size: 1.5em;
+        font-weight: bold;
+        text-decoration: none;
+        
+        /* position the text centrally*/
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        opacity: 0;
+        transition: opacity .5s;
+    }
+
+    &:hover .moreInfo {
+        opacity: 1;
+    }
+
+    .nftSingle {
+        border-radius: 6px;
+        height: 250px;
+        display: flex;
+        margin-left: auto;
+        margin-right: auto;
+
+        filter: blur(0px);
+        transition: filter 0.3s ease-in;
+        transform: scale(1.1);
+    }
+
+    &:hover .nftSingle {
+        filter: blur(3px);
+    }
+  }
+}
+
+.imgInModal {
+  height: 400px;
+  width: 550px;
+  display: flex;
+  margin: 20px auto;
+  object-fit: contain;
+}
+
+.modalContainer {
+  margin-right: 38px;
+}
+
+.detailContainer {
+  display: flex;
+  flex-direction: column;
+
+  .detailRow {
+    display: flex;
+    flex-direction: row;
+
+    .detailSub{
+      width: 30%;
+      text-align: center;
+
+      font-size: medium;
+      font-weight: bold;
+      color: rgba(0, 0, 0, 0.85);
+    }
+
+    .detailDesc{
+      width: 70%;
+      font-size: medium;
+      color: rgba(0, 0, 0, 0.85);
+    }
+  }
+}

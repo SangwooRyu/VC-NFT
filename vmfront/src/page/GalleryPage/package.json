@@ -1,0 +1,7 @@
+{
+    "name": "gallery",
+    "version": "0.0.0",
+    "private": false,
+    "main": "./GalleryPage.js"
+  }
+  
